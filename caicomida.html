@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cai comida</title>
+  <link rel="stylesheet" href="caicomida.css" />
+</head>
+
+<body>
+
+  <!-- Container principal do jogo -->
+  <div id="container">
+
+    <!-- Área onde ocorre o jogo -->
+    <div id="game">
+      <!-- Jogador (coelho) -->
+      <div id="player"></div>
+    </div>
+
+    <!-- Painel de pontuação e vidas -->
+    <div id="scoreboard">
+      <span id="score">Pontos: 0</span>
+      <span id="lives">Vidas: 3</span>
+    </div>
+
+    <!-- Botão de voltar para a página de jogos -->
+    <div class="button-container">
+      <a href="jogos.html">
+        <button class="voltar">VOLTAR PARA A NUBEGAMES</button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Tela de Game Over, exibida quando vidas chegam a 0 -->
+  <div id="game-over" class="hidden">
+    <div id="game-over-content">
+      <h1>Fim de Jogo!</h1>
+      <p id="final-score">Sua pontuação: 0</p>
+      <button id="restart-button">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <!-- Script principal do jogo -->
+  <script src="caicomida.js"></script>
+</body>
+
+</html>
